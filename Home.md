@@ -1,1 +1,2 @@
-Welcome to the Easy-webdev-startpack wiki!
+Привет!
+Easy-webdev-startpack это стартовый шаблон для вёрстки сайтов с применением Gulp 4.
